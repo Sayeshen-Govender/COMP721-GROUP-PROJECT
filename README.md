@@ -16,7 +16,7 @@ Open Google Colab:
 
 https://colab.research.google.com
 
-At the top menu, click File → Upload notebook.
+At the top menu, click File -> Upload notebook.
 
 Click Choose file.
 
@@ -24,4 +24,4 @@ Browse to the unzipped project folder and select:
 
 COMP721 Project.ipynb
 
-The notebook will open in Colab — you can now run all cells.
+The notebook will open in Colab. You can now run all cells.
